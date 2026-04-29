@@ -1,0 +1,26 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" rx="36" fill="#F8F8F6"/>
+  <text x="72" y="76" fill="#2F2A35" font-family="PingFang SC, Arial, sans-serif" font-size="34" font-weight="700">怎么选择模式</text>
+  <text x="72" y="116" fill="#706778" font-family="PingFang SC, Arial, sans-serif" font-size="20">不知道用哪个模式时，直接复制万能 prompt，让 AI 只问一个问题。</text>
+
+  <g font-family="PingFang SC, Arial, sans-serif">
+    <rect x="72" y="168" width="500" height="94" rx="22" fill="#FFFFFF" stroke="#E7DEE7"/>
+    <text x="104" y="208" fill="#2F2A35" font-size="23" font-weight="700">我已经有满意页，想提炼规则</text>
+    <text x="104" y="238" fill="#8A7E92" font-size="18">用「提取」：输出或更新 DESIGN.md</text>
+    <rect x="628" y="168" width="500" height="94" rx="22" fill="#FFFFFF" stroke="#E7DEE7"/>
+    <text x="660" y="208" fill="#2F2A35" font-size="23" font-weight="700">我要做第二页 / 迁移旧页</text>
+    <text x="660" y="238" fill="#8A7E92" font-size="18">用「搭建」：按参考系统搭建页面</text>
+
+    <rect x="72" y="304" width="500" height="94" rx="22" fill="#FFFFFF" stroke="#E7DEE7"/>
+    <text x="104" y="344" fill="#2F2A35" font-size="23" font-weight="700">页面做出来了，感觉不统一</text>
+    <text x="104" y="374" fill="#8A7E92" font-size="18">用「检查」：检查对齐和节点结构</text>
+    <rect x="628" y="304" width="500" height="94" rx="22" fill="#FFFFFF" stroke="#E7DEE7"/>
+    <text x="660" y="344" fill="#2F2A35" font-size="23" font-weight="700">这页 OK，以后都按这个来</text>
+    <text x="660" y="374" fill="#8A7E92" font-size="18">用「沉淀」：沉淀规则和错误经验</text>
+
+    <rect x="72" y="470" width="1056" height="120" rx="24" fill="#2F2A35"/>
+    <text x="104" y="516" fill="#FFFFFF" font-size="24" font-weight="700">最傻瓜式 prompt</text>
+    <text x="104" y="552" fill="#E9DCE8" font-size="19">请使用 $i-figma-spec，处理当前 Figma 规范页工作流。</text>
+    <text x="104" y="582" fill="#E9DCE8" font-size="19">如果上下文不足，请只问我一个问题：这次要提取、搭建、检查还是沉淀？</text>
+  </g>
+</svg>

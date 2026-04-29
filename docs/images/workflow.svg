@@ -1,0 +1,42 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="520" rx="36" fill="#FAF7F2"/>
+  <text x="72" y="78" fill="#2F2A35" font-family="PingFang SC, Arial, sans-serif" font-size="34" font-weight="700">i-figma-spec 工作流</text>
+  <text x="72" y="118" fill="#706778" font-family="PingFang SC, Arial, sans-serif" font-size="20">从参考系统出发，而不是从当前页面倒推规范</text>
+
+  <g font-family="PingFang SC, Arial, sans-serif">
+    <rect x="72" y="178" width="210" height="150" rx="24" fill="#FFFFFF" stroke="#E6DDE8"/>
+    <text x="104" y="226" fill="#2F2A35" font-size="24" font-weight="700">1. 提取</text>
+    <text x="104" y="264" fill="#706778" font-size="18">提取规范</text>
+    <text x="104" y="294" fill="#706778" font-size="16">参考页</text>
+    <text x="104" y="320" fill="#706778" font-size="16">设计规则</text>
+
+    <rect x="350" y="178" width="210" height="150" rx="24" fill="#FFFFFF" stroke="#E6DDE8"/>
+    <text x="382" y="226" fill="#2F2A35" font-size="24" font-weight="700">2. 搭建</text>
+    <text x="382" y="264" fill="#706778" font-size="18">搭建页面</text>
+    <text x="382" y="294" fill="#706778" font-size="16">新建页面</text>
+    <text x="382" y="320" fill="#706778" font-size="16">或迁移旧页</text>
+
+    <rect x="628" y="178" width="210" height="150" rx="24" fill="#FFFFFF" stroke="#E6DDE8"/>
+    <text x="660" y="226" fill="#2F2A35" font-size="24" font-weight="700">3. 检查</text>
+    <text x="660" y="264" fill="#706778" font-size="18">检查对齐</text>
+    <text x="660" y="294" fill="#706778" font-size="16">画板 / 自动布局</text>
+    <text x="660" y="320" fill="#706778" font-size="16">间距 / 状态</text>
+
+    <rect x="906" y="178" width="210" height="150" rx="24" fill="#FFFFFF" stroke="#E6DDE8"/>
+    <text x="938" y="226" fill="#2F2A35" font-size="24" font-weight="700">4. 沉淀</text>
+    <text x="938" y="264" fill="#706778" font-size="18">沉淀规则</text>
+    <text x="938" y="294" fill="#706778" font-size="16">确认规则</text>
+    <text x="938" y="320" fill="#706778" font-size="16">下次检查清单</text>
+
+    <path d="M292 253H340" stroke="#B99BB1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M330 243L340 253L330 263" stroke="#B99BB1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M570 253H618" stroke="#B99BB1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M608 243L618 253L608 263" stroke="#B99BB1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M848 253H896" stroke="#B99BB1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M886 243L896 253L886 263" stroke="#B99BB1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="72" y="390" width="1044" height="64" rx="18" fill="#F0E8F0"/>
+  <text x="104" y="430" fill="#4A4053" font-family="PingFang SC, Arial, sans-serif" font-size="20" font-weight="700">核心规则：</text>
+  <text x="224" y="430" fill="#4A4053" font-family="PingFang SC, Arial, sans-serif" font-size="20">先区分参考系统、源内容和当前输出，再开始行动。</text>
+</svg>

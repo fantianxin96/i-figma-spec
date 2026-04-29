@@ -1,0 +1,29 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" rx="36" fill="#FBF8F4"/>
+  <text x="72" y="76" fill="#2F2A35" font-family="PingFang SC, Arial, sans-serif" font-size="34" font-weight="700">结构归属检查</text>
+  <text x="72" y="116" fill="#706778" font-family="PingFang SC, Arial, sans-serif" font-size="20">先判断媒介和页面类型，再判断每一层属于什么结构。</text>
+
+  <rect x="72" y="164" width="1056" height="396" rx="28" fill="#FFFFFF" stroke="#E6DDE8"/>
+  <rect x="112" y="210" width="180" height="300" rx="22" fill="#F6EEF3" stroke="#E7D6E2"/>
+  <text x="142" y="250" fill="#554A5E" font-family="PingFang SC, Arial, sans-serif" font-size="22" font-weight="700">导航结构</text>
+  <rect x="142" y="282" width="120" height="18" rx="9" fill="#D8C6D6"/>
+  <rect x="142" y="318" width="120" height="18" rx="9" fill="#D8C6D6"/>
+  <rect x="142" y="354" width="120" height="18" rx="9" fill="#D8C6D6"/>
+
+  <rect x="330" y="210" width="750" height="68" rx="18" fill="#F2EDF4" stroke="#E4D9E5"/>
+  <text x="362" y="253" fill="#554A5E" font-family="PingFang SC, Arial, sans-serif" font-size="22" font-weight="700">内容头部 = 标题 + 说明 + 操作 + 边界</text>
+  <line x1="354" y1="278" x2="1056" y2="278" stroke="#D9CFDB" stroke-width="2"/>
+
+  <rect x="330" y="318" width="330" height="150" rx="22" fill="#F8F6F9" stroke="#E5DDE7"/>
+  <text x="362" y="362" fill="#554A5E" font-family="PingFang SC, Arial, sans-serif" font-size="22" font-weight="700">主体内容</text>
+  <text x="362" y="396" fill="#8A7E92" font-family="PingFang SC, Arial, sans-serif" font-size="18">卡片 / 表单 / 列表 / 文案</text>
+  <text x="362" y="426" fill="#8A7E92" font-family="PingFang SC, Arial, sans-serif" font-size="18">必须归到正确区域</text>
+
+  <rect x="704" y="318" width="376" height="150" rx="22" fill="#F8F6F9" stroke="#E5DDE7"/>
+  <text x="736" y="362" fill="#554A5E" font-family="PingFang SC, Arial, sans-serif" font-size="22" font-weight="700">意义分组</text>
+  <text x="736" y="396" fill="#8A7E92" font-family="PingFang SC, Arial, sans-serif" font-size="18">数据 / 示例 / 状态 / 图示</text>
+  <text x="736" y="426" fill="#8A7E92" font-family="PingFang SC, Arial, sans-serif" font-size="18">作为一组整体处理</text>
+
+  <rect x="72" y="594" width="1056" height="48" rx="16" fill="#EFE8F0"/>
+  <text x="104" y="625" fill="#4A4053" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="700">未完成媒介和结构归属判断前，不要移动位置、改自动布局、高度或分割线。</text>
+</svg>
